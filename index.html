@@ -14,8 +14,12 @@
         content="Ali Abdullahi Omane, Digital Marketing Specialist, SEO Strategist, Social Media Manager, YouTube SEO, Local SEO, Web Developer, Kenya">
 
     <meta name="author" content="Ali Abdullahi Omane">
+    <meta name="theme-color" content="#0b0d0b">
+    <meta property="og:title" content="Ali Abdullahi Omane | Digital Marketing & SEO">
+    <meta property="og:description" content="Digital marketing, SEO and social media strategy for brands ready to grow online.">
+    <meta property="og:type" content="website">
 
-    <title>Ali Abdullahi Omane | Digital Marketing Specialist</title>
+    <title>Ali Abdullahi Omane | Digital Marketing &amp; SEO</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -24,6 +28,7 @@
 
 <body>
 
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
     <!-- =========================================
          HEADER
@@ -38,7 +43,7 @@
             </a>
 
 
-            <nav class="navigation" id="navigation">
+            <nav class="navigation" id="navigation" aria-label="Main navigation">
 
                 <a href="#home">Home</a>
 
@@ -63,9 +68,11 @@
 
 
             <button
+                type="button"
                 class="menu-toggle"
                 id="menuToggle"
                 aria-label="Open navigation menu"
+                aria-controls="navigation"
                 aria-expanded="false"
             >
                 <span></span>
@@ -83,7 +90,7 @@
          MAIN
     ========================================== -->
 
-    <main>
+    <main id="main-content">
 
 
         <!-- =========================================
@@ -169,37 +176,28 @@
 
                 <!-- HERO PHOTO -->
 
-                <div class="hero-profile">
+                    <div class="hero-profile">
 
-                    <div class="profile-image-wrapper">
+                        <div class="profile-image-wrapper">
+                            <img
+                                src="image.jpg"
+                                alt="Ali Abdullahi Omane, digital marketing specialist"
+                                class="profile-image"
+                                fetchpriority="high"
+                            >
+                        </div>
 
-                        <img
-                            src="image.png"
-                            alt="Ali Abdullahi Omane"
-                            class="profile-image"
-                        >
-
+                        <div class="profile-caption">
+                            <div>
+                                <p class="profile-label">DIGITAL STRATEGIST</p>
+                                <h2>Strategy.<br>Creativity.<br>Results.</h2>
+                            </div>
+                            <p class="profile-note">
+                                Combining marketing strategy, creative content
+                                and technology to help brands grow.
+                            </p>
+                        </div>
                     </div>
-
-
-                    <p class="profile-label">
-                        DIGITAL STRATEGIST
-                    </p>
-
-
-                    <h2>
-                        Strategy.<br>
-                        Creativity.<br>
-                        Results.
-                    </h2>
-
-
-                    <p>
-                        Combining marketing strategy, creative content
-                        and technology to help brands grow.
-                    </p>
-
-                </div>
 
             </div>
 
@@ -236,7 +234,7 @@
 
                     <strong
                         class="counter"
-                        data-target="5"
+                        data-target="6"
                     >
                         0
                     </strong>
@@ -559,10 +557,7 @@
 
                     <!-- SERVICE 04 -->
 
-                    <article
-                        class="service-card clickable-card"
-                        data-link="youtube"
-                    >
+                    <article class="service-card">
 
                         <span class="service-number">
                             04
@@ -1406,7 +1401,7 @@
             <div class="footer-right">
 
                 <p>
-                    © 2026 Ali Abdullahi Omane.
+                    © <span data-current-year>2026</span> Ali Abdullahi Omane.
                     All Rights Reserved.
                 </p>
 
